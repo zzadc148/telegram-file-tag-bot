@@ -1,0 +1,13 @@
+name = "telegram-file-tag-bot"
+main = "src/index.js"
+compatibility_date = "2026-03-13"
+workers_dev = true
+
+[assets]
+directory = "./static"
+binding = "ASSETS"
+
+[[kv_namespaces]]
+binding = "FILE_TAG_KV"
+id = "YOUR_KV_NAMESPACE_ID"
+preview_id = "YOUR_KV_PREVIEW_NAMESPACE_ID"
