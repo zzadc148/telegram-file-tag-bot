@@ -5,11 +5,6 @@
 
 ## 仓库描述
 
-适合放在 GitHub 仓库描述中的一句话：
-
-`Telegram private-channel file archive bot built on Cloudflare Workers, using Workers KV and hashtag index messages for searchable file retrieval.`
-
-如果你想用中文版本：
 
 `部署在 Cloudflare Workers 上的 Telegram 私有频道文件归档索引机器人，使用 Workers KV 和 hashtag 索引消息实现可搜索回溯。`
 
